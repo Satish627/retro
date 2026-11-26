@@ -11,7 +11,7 @@ export const profile = {
     { label: "TRAINING", value: "MSc Computer Science, DTU" },
     { label: "MAIN GEAR", value: "Next.js, TypeScript, React, Node.js" },
   ],
-  cv: "/Satish_Gurung_CV.pdf",
+  cv: "/retro/Satish_Gurung_CV.pdf",
   email: "satish.grg627@gmail.com",
   links: [
     { label: "PHONE", value: "+45 53 78 17 26", href: "tel:+4553781726" },
